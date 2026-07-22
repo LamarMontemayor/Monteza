@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Monteza ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- ================= PASSWORD ================= -->
+
+<div id="password-screen">
+
+<div class="login-box">
+
+<h1>💖</h1>
+
+<h2>A Little Surprise</h2>
+
+<p>Only for Monteza ❤️</p>
+
+<input
+type="password"
+id="password"
+placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+Unlock ❤️
+</button>
+
+<p id="wrong"></p>
+
+</div>
+
+</div>
+
+<!-- ================= WEBSITE ================= -->
+
+<div id="main">
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <h1>Hi Monteza ❤️</h1>
+
+        <p>
+            I made something special just for you.
+            Every page is one of my favorite memories with you.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button onclick="scrollToLetter()">
+                💌 Open My Heart
+            </button>
+
+            <button onclick="playMusic()">
+                🎵 Play Music
+            </button>
+
+            <button onclick="pauseMusic()">
+                ⏸ Pause
+            </button>
+
+        </div>
+
+    </div>
+
+</section>    
+
+<!-- LOVE LETTER -->
+
+<section class="card" id="letter">
+
+<h2>💌 A Letter For You</h2>
+
+<p id="typing"></p>
+
+</section>
+
+<!-- TIMER -->
+
+<section class="card">
+
+<h2>❤️ Since June 28, 2026</h2>
+
+<div class="timer">
+
+<div>
+
+<span id="days">0</span>
+
+<p>Days</p>
+
+</div>
+
+<div>
+
+<span id="hours">0</span>
+
+<p>Hours</p>
+
+</div>
+
+<div>
+
+<span id="minutes">0</span>
+
+<p>Minutes</p>
+
+</div>
+
+<div>
+
+<span id="seconds">0</span>
+
+<p>Seconds</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- OUR STORY -->
+
+<section class="card">
+
+<h2>🌸 Our Story</h2>
+
+<div class="timeline">
+
+<div class="item">
+
+<h3>❤️ June 28, 2026</h3>
+
+<p>
+
+The day everything started.
+
+One of my favorite dates.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>🎮 Playing Together</h3>
+
+<p>
+
+No matter what game we played,
+
+being with you made it fun.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>📞 Long Calls</h3>
+
+<p>
+
+Hours felt like minutes.
+
+I never wanted our conversations to end.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>💌 This Website</h3>
+
+<p>
+
+A little gift,
+
+made with love,
+
+just for you.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GAMES -->
+
+<section class="card">
+
+<h2>🎮 Our Games</h2>
+
+<div class="games">
+
+<div class="game">
+
+🎮 Roblox
+
+<p>
+
+Every adventure became a memory.
+
+</p>
+
+</div>
+
+<div class="game">
+
+🎮 Every Other Game
+
+<p>
+
+Whether we won or lost,
+
+my favorite teammate was always you.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DISCORD -->
+
+<section class="card">
+
+<h2>📞 Our Calls</h2>
+
+<div class="discord">
+
+<div class="call">
+
+📞
+
+<div>
+
+<h3>2 Day Call</h3>
+
+<p>
+
+One of my favorite memories.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="call">
+
+📞
+
+<div>
+
+<h3>15 Hour Call</h3>
+
+<p>
+
+Talking with you never gets boring.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="call">
+
+📞
+
+<div>
+
+<h3>Late Night Calls</h3>
+
+<p>
+
+Those are the moments I'll always treasure.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<h2>📸 Our Memories</h2>
+
+<div class="photos">
+
+<img src="assets/photo1.png">
+
+<img src="assets/photo2.png">
+
+<img src="assets/photo3.png">
+
+<img src="assets/photo4.png">
+
+</div>
+
+</section>
+
+<!-- WHY -->
+
+<section class="card">
+
+<h2>❤️ Why I Like You</h2>
+
+<div class="reasons">
+
+<div>❤️ Your Smile</div>
+
+<div>😂 Your Laugh</div>
+
+<div>🌸 Your Kindness</div>
+
+<div>🎮 Playing Together</div>
+
+<div>📞 Our Calls</div>
+
+<div>💖 Simply Being You</div>
+
+</div>
+
+</section>
+
+<!-- SURPRISE -->
+
+<section class="card">
+
+<h2>🎁 One Last Thing...</h2>
+
+<button onclick="surprise()">
+
+Click Me ❤️
+
+</button>
+
+<p id="message"></p>
+
+</section>
+
+<!-- AI NOTE -->
+
+<section class="card note">
+
+<h2>🤍 A Little Note</h2>
+
+<p id="note-text" class="hidden-text"></p>
+
+</section>
+
+<!-- END -->
+
+<section class="ending">
+   
+
+<h1>❤️</h1>
+
+<h2>Thank You</h2>
+
+<p id="ending-text" class="hidden-text"></p>
+
+</section>
+
+has become something I truly treasure.
+
+I know this website isn't perfect,
+
+but every line of code was written with you in mind.
+
+Thank you for trusting me,
+
+for making me smile,
+
+and for being the wonderful person you are.
+
+I hope this is only the beginning of all the memories we'll create together.
+
+With all my love,
+
+<b>JB</b>
+
+❤️
+
+</p>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
