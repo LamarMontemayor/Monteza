@@ -2,10 +2,11 @@ const PASSWORD = "1414";
 
 // Password
 function checkPassword() {
-    const input = document.getElementById("password").value;
+    const input = document.getElementById("password").value.trim();
     const wrong = document.getElementById("wrong");
 
     if (input === PASSWORD) {
+        playMusic();
         document.getElementById("password-screen").style.display = "none";
         document.getElementById("main").style.display = "block";
         startTimer();
@@ -13,7 +14,7 @@ function checkPassword() {
         setupRevealText();
     } else {
         wrong.innerHTML = "❌ Wrong password, try again ❤️";
-        document.querySelector(".password-box").animate([
+        document.querySelector(".login-box").animate([
             { transform: "translateX(-8px)" },
             { transform: "translateX(8px)" },
             { transform: "translateX(-8px)" },
@@ -296,6 +297,7 @@ checkPassword();
 const music = new Audio("assets/music.mp3");
 
 music.loop = true;
+music.volume = 1;
 
 function playMusic(){
 
@@ -310,3 +312,45 @@ function pauseMusic(){
     music.pause();
 
 }
+
+function createFlowerBurst(event) {
+    const button = event.target.closest("button");
+    if (!button) return;
+
+    const burst = document.createElement("div");
+    burst.className = "flower-burst";
+
+    const rect = button.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+
+    burst.style.left = `${x}px`;
+    burst.style.top = `${y}px`;
+
+    const flowers = ["🌹", "🌸", "🪻", "🌼"];
+
+    for (let i = 0; i < 28; i++) {
+        const petal = document.createElement("span");
+        petal.className = "flower-particle";
+        petal.textContent = flowers[i % flowers.length];
+
+        petal.style.left = `${Math.random() * 30 - 15}px`;
+        petal.style.top = `${Math.random() * 30 - 15}px`;
+        petal.style.setProperty("--drift-x", `${(Math.random() - 0.5) * 420}px`);
+        petal.style.setProperty("--drift-y", `${120 + Math.random() * 260}px`);
+        petal.style.setProperty("--rotate", `${Math.random() * 1080 - 540}deg`);
+        petal.style.animationDuration = `${2 + Math.random() * 1.2}s`;
+        petal.style.animationDelay = `${Math.random() * 0.1}s`;
+
+        burst.appendChild(petal);
+    }
+
+    document.body.appendChild(burst);
+    setTimeout(() => burst.remove(), 3200);
+}
+
+document.addEventListener("click", (event) => {
+    if (event.target.closest("button")) {
+        createFlowerBurst(event);
+    }
+});
