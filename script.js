@@ -1,4 +1,4 @@
-const PASSWORD = "1414";
+const PASSWORD = "14";
 
 // Password
 function checkPassword() {
